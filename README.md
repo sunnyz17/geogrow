@@ -71,7 +71,7 @@ You retain total control over your data. Depending on your jurisdiction (such as
 ### How to Request Data Deletion:
 You can request the permanent deletion of your GEOGrow.ai account, personal data, and all synced third-party API data (including data retrieved via Meta/Instagram APIs) at any time.
 
-1. **Via Email:** Send an explicit request to **privacy@geogrowai.ai** with the subject line "Data Deletion Request".
+1. **Via Email:** Send an explicit request to **sunny@salesmost.com** with the subject line "Data Deletion Request".
 2. **Via Workspace Dashboard:** Navigate to your Account Settings -> Connected Apps, click "Disconnect" on any active API channel to immediately void tokens, or select "Delete Account" to permanently wipe your profile from our systems.
 
 Upon receiving a verified request via email, we will completely erase your data from our active databases within thirty (30) business days, subject to any lingering legal preservation obligations.
@@ -88,5 +88,5 @@ We may update this Privacy Policy from time to time to reflect changes in our op
 
 If you have any questions, concerns, or complaints regarding this Privacy Policy or our data-handling practices, please reach out to us:
 
-* **Email:** privacy@geogrowai.ai
+* **Email:** sunny@salesmost.com
 * **Website Contact:** [https://geogrowai.ai/](https://geogrowai.ai/)
